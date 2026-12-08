@@ -1,0 +1,33 @@
+# ─────────────────────────────────────────────────────────────
+#  HORARIOS DE LA WEB
+#  Cambia aquí días y horas y la web se actualiza sola.
+#  Respeta los espacios al principio de cada línea.
+# ─────────────────────────────────────────────────────────────
+
+rca:
+  - grupo: Baby Basket
+    edad: "4 a 6 años"
+    dias: "Por confirmar"
+    hora: "--:--"
+  - grupo: Escuela deportiva
+    edad: "7 a 11 años"
+    dias: "Por confirmar"
+    hora: "--:--"
+  - grupo: Premini federado
+    edad: "10 y 11 años"
+    dias: "Por confirmar"
+    hora: "--:--"
+  - grupo: El Club de La Canasta Grande
+    edad: "12 a 14 años"
+    dias: "Jueves"
+    hora: "--:--"
+
+sala:
+  - grupo: Entrenamiento de fuerza
+    edad: "Adultos"
+    dias: "Por confirmar"
+    hora: "--:--"
+  - grupo: Workout funcional
+    edad: "Adultos"
+    dias: "Por confirmar"
+    hora: "--:--"

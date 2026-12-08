@@ -1,0 +1,13 @@
+title: Rural Champs Academy
+description: Baloncesto, entrenamiento y vida rural en Pontecaldelas (Pontevedra).
+lang: es
+whatsapp: "34626068596"
+whatsapp_texto: "Hola! Escribo desde la web de Rural Champs 🐓"
+instagram: ruralchamps_
+lugar: Pontecaldelas · Pontevedra
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+timezone: Europe/Madrid
+exclude:
+  - README.md
+  - preview.py

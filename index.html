@@ -1,0 +1,142 @@
+---
+layout: default
+---
+{% capture wa %}https://wa.me/{{ site.whatsapp }}?text={{ site.whatsapp_texto | uri_escape }}{% endcapture %}
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ site.lugar }}</p>
+    <h1>Deporte rural<br>con alma <span class="accent">de club</span></h1>
+    <p class="lead">Baloncesto para peques y chavales, entrenamiento para adultos, verano al aire libre y una huerta donde también se aprende. Todo en el rural, todo cerca de casa.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ wa }}" target="_blank" rel="noopener">Ven a probar sin compromiso</a>
+      <a class="btn btn-ghost" href="https://instagram.com/{{ site.instagram }}" target="_blank" rel="noopener">Síguenos en Instagram</a>
+    </div>
+    <p class="badge">🏆 Mejor Club Gallego · Acción Social 25/26</p>
+  </div>
+</section>
+
+<!-- ───────────── RCA ───────────── -->
+<section class="section" id="rca">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Baloncesto base</p>
+      <h2>RCA</h2>
+      <p>Rural Champs Academy nació como deporte escolar en el CEIP Cordo Boullosa y hoy somos unos 30 chavales y chavalas de 4 a 14 años. Entrenamos con canastas a su medida y con una idea clara: que jugar al baloncesto sea lo mejor de su semana.</p>
+      <p>Esta temporada federamos por primera vez un equipo Premini, sin dejar de lado a quien solo quiere aprender y divertirse.</p>
+      <ul class="prices">
+        <li><strong>1 día a la semana</strong><span>20 €/mes</span></li>
+        <li><strong>2 días a la semana</strong><span>32 €/mes</span></li>
+      </ul>
+      <p class="small">El Premini federado se inscribe a través de Baloncesto Estudiantes Pontevedra.</p>
+    </div>
+    <div class="card">
+      <h3>Actividades y horarios</h3>
+      <table class="schedule">
+        {% for g in site.data.horarios.rca %}
+        <tr><td><strong>{{ g.grupo }}</strong><br><span>{{ g.edad }}</span></td><td>{{ g.dias }}<br><span>{{ g.hora }}</span></td></tr>
+        {% endfor %}
+      </table>
+      <a class="btn btn-primary block" href="{{ wa }}" target="_blank" rel="noopener">Pregunta por un hueco</a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── LA SALA ───────────── -->
+<section class="section dark" id="sala">
+  <div class="wrap split reverse">
+    <div>
+      <p class="kicker">Entrenamiento adultos</p>
+      <h2>La Sala</h2>
+      <p>Fuerza, movilidad y trabajo funcional en grupos pequeños. Sin espejos ni postureo: entrenamiento de verdad, adaptado a cada cuerpo y a cada edad.</p>
+      <p>Da igual si vienes de cero o si llevas años entrenando. Aquí se suda, se aprende y se sale mejor de lo que se entró.</p>
+    </div>
+    <div class="card card-dark">
+      <h3>Actividades y horarios</h3>
+      <table class="schedule">
+        {% for g in site.data.horarios.sala %}
+        <tr><td><strong>{{ g.grupo }}</strong><br><span>{{ g.edad }}</span></td><td>{{ g.dias }}<br><span>{{ g.hora }}</span></td></tr>
+        {% endfor %}
+      </table>
+      <a class="btn btn-primary block" href="{{ wa }}" target="_blank" rel="noopener">Reserva tu clase de prueba</a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── ESCUELA DE VERANO ───────────── -->
+<section class="section" id="verano">
+  <div class="wrap">
+    <p class="kicker">Campus de verano</p>
+    <h2>Escuela de verano</h2>
+    <p class="intro">Semanas de deporte, naturaleza y juego para que el verano también sea de campo.</p>
+    <div class="grid3">
+      <div class="tile"><span class="tile-ico">🏀</span><h3>Baloncesto y multideporte</h3><p>Técnica, juegos y retos cada mañana, adaptados a cada edad.</p></div>
+      <div class="tile"><span class="tile-ico">🌳</span><h3>Naturaleza</h3><p>Rutas, río, juegos al aire libre y mucho espacio para moverse.</p></div>
+      <div class="tile"><span class="tile-ico">🌱</span><h3>Huerta</h3><p>Plantar, regar y recoger: aprender de dónde sale lo que comemos.</p></div>
+    </div>
+    <p class="center"><a class="btn btn-primary" href="{{ wa }}" target="_blank" rel="noopener">Avísame cuando abran las plazas</a></p>
+  </div>
+</section>
+
+<!-- ───────────── HUERTA ───────────── -->
+<section class="section soft" id="huerta">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Tierra y temporada</p>
+      <h2>Huerta</h2>
+      <p>Cultivamos en bancales, con compost hecho en casa y siguiendo el ritmo de cada estación. La huerta es otra forma de entrenar: paciencia, constancia y trabajo en equipo.</p>
+      <p>Aquí compartimos lo que sembramos, lo que aprendemos y lo que (a veces) nos come el bicho.</p>
+    </div>
+    <div class="card">
+      <h3>Qué hacemos</h3>
+      <ul class="list">
+        <li>Siembra y cuidado por temporadas</li>
+        <li>Compost y abono propios</li>
+        <li>Talleres para peques y familias</li>
+        <li>Cosecha compartida</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── FILOSOFÍA ───────────── -->
+<section class="section dark" id="filosofia">
+  <div class="wrap">
+    <p class="kicker">Cómo trabajamos</p>
+    <h2>Filosofía</h2>
+    <p class="intro">Creemos que el deporte en el rural es una forma de hacer comunidad. No buscamos fichar talentos, buscamos que nadie se quede fuera y que cada uno llegue tan lejos como quiera.</p>
+    <ol class="steps">
+      <li><span>1</span><h3>Adherencia</h3><p>Que les guste venir. Lo primero es disfrutar.</p></li>
+      <li><span>2</span><h3>Hábito</h3><p>Que el deporte forme parte de su semana.</p></li>
+      <li><span>3</span><h3>Compromiso</h3><p>Con el grupo, con el entrenador y consigo mismos.</p></li>
+      <li><span>4</span><h3>Excelencia</h3><p>Dar lo mejor de cada uno, sea cual sea su nivel.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ───────────── BLOG ───────────── -->
+<section class="section" id="blog">
+  <div class="wrap">
+    <p class="kicker">Lo último</p>
+    <h2>Blog</h2>
+    <div class="grid3">
+      {% for post in site.posts limit:3 %}
+      <a class="post-card" href="{{ post.url | relative_url }}">
+        <p class="post-date">{{ post.date | date: "%d/%m/%Y" }}</p>
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.excerpt | strip_html | truncatewords: 22 }}</p>
+      </a>
+      {% endfor %}
+    </div>
+    <p class="center"><a class="btn btn-ghost-dark" href="{{ '/blog/' | relative_url }}">Ver todas las entradas</a></p>
+  </div>
+</section>
+
+<!-- ───────────── CONTACTO ───────────── -->
+<section class="section cta">
+  <div class="wrap center">
+    <h2>¿Hablamos?</h2>
+    <p class="intro">Escríbenos por WhatsApp y te contamos horarios, huecos y cómo empezar.</p>
+    <a class="btn btn-light" href="{{ wa }}" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div>
+</section>
