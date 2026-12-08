@@ -37,3 +37,12 @@ Aquí va el texto. Una línea en blanco separa los párrafos.
 
 La línea `imagen:` es opcional. Para usarla, sube antes la foto a `assets/img/`.
 Recuerda pedir permiso a las familias antes de publicar fotos con caras de menores.
+
+## Fotos
+
+Todas las fotos están en `assets/img/` (ya reducidas a 1600 px y sin datos de ubicación).
+
+- **Cambiar una foto:** sube la nueva a `assets/img/` con el **mismo nombre** y se sustituye sola.
+- **Foto nueva en el blog:** súbela a `assets/img/` y pon su ruta en la línea `imagen:` de la entrada.
+- Antes de subir fotos nuevas, reduce su tamaño (máximo 1600 px de lado) para que la web cargue rápido.
+- Recuerda el permiso de imagen de las familias cuando salgan menores.

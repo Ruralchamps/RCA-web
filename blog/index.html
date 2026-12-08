@@ -10,6 +10,7 @@ title: Blog
     <div class="post-list">
       {% for post in site.posts %}
       <a class="post-card" href="{{ post.url | relative_url }}">
+        {% if post.imagen %}<img class="post-thumb" loading="lazy" decoding="async" src="{{ post.imagen | relative_url }}" alt="">{% endif %}
         <p class="post-date">{{ post.date | date: "%d/%m/%Y" }}</p>
         <h3>{{ post.title }}</h3>
         <p>{{ post.excerpt | strip_html | truncatewords: 30 }}</p>

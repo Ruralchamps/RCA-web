@@ -4,61 +4,80 @@ layout: default
 {% capture wa %}https://wa.me/{{ site.whatsapp }}?text={{ site.whatsapp_texto | uri_escape }}{% endcapture %}
 
 <section class="hero">
-  <div class="wrap">
-    <p class="eyebrow">{{ site.lugar }}</p>
-    <h1>Deporte rural<br>con alma <span class="accent">de club</span></h1>
-    <p class="lead">Baloncesto para peques y chavales, entrenamiento para adultos, verano al aire libre y una huerta donde también se aprende. Todo en el rural, todo cerca de casa.</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="{{ wa }}" target="_blank" rel="noopener">Ven a probar sin compromiso</a>
-      <a class="btn btn-ghost" href="https://instagram.com/{{ site.instagram }}" target="_blank" rel="noopener">Síguenos en Instagram</a>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">{{ site.lugar }}</p>
+      <h1>Deporte rural<br>con alma <span class="accent">de club</span></h1>
+      <p class="lead">Baloncesto para peques y chavales, entrenamiento para adultos, verano al aire libre y una huerta donde también se aprende. Todo en el rural, todo cerca de casa.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ wa }}" target="_blank" rel="noopener">Ven a probar sin compromiso</a>
+        <a class="btn btn-ghost" href="https://instagram.com/{{ site.instagram }}" target="_blank" rel="noopener">Síguenos en Instagram</a>
+      </div>
+      <p class="badge">🏆 Mejor Club Gallego · Acción Social 25/26</p>
     </div>
-    <p class="badge">🏆 Mejor Club Gallego · Acción Social 25/26</p>
+    <div class="hero-photo">
+      <img src="{{ '/assets/img/retrato-sonrisa.jpg' | relative_url }}" alt="Entrenador sonriendo con gorra y camiseta de Rural Champs" style="object-position:50% 30%">
+    </div>
   </div>
 </section>
 
 <!-- ───────────── RCA ───────────── -->
 <section class="section" id="rca">
-  <div class="wrap split">
-    <div>
-      <p class="kicker">Baloncesto base</p>
-      <h2>RCA</h2>
-      <p>Rural Champs Academy nació como deporte escolar en el CEIP Cordo Boullosa y hoy somos unos 30 chavales y chavalas de 4 a 14 años. Entrenamos con canastas a su medida y con una idea clara: que jugar al baloncesto sea lo mejor de su semana.</p>
-      <p>Esta temporada federamos por primera vez un equipo Premini, sin dejar de lado a quien solo quiere aprender y divertirse.</p>
-      <ul class="prices">
-        <li><strong>1 día a la semana</strong><span>20 €/mes</span></li>
-        <li><strong>2 días a la semana</strong><span>32 €/mes</span></li>
-      </ul>
-      <p class="small">El Premini federado se inscribe a través de Baloncesto Estudiantes Pontevedra.</p>
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="kicker">Baloncesto base</p>
+        <h2>RCA</h2>
+        <p>Rural Champs Academy nació como deporte escolar en el CEIP Cordo Boullosa y hoy somos unos 30 chavales y chavalas de 4 a 14 años. Entrenamos con canastas a su medida y con una idea clara: que jugar al baloncesto sea lo mejor de su semana.</p>
+        <p>Esta temporada federamos por primera vez un equipo Premini, sin dejar de lado a quien solo quiere aprender y divertirse.</p>
+        <ul class="prices">
+          <li><strong>1 día a la semana</strong><span>20 €/mes</span></li>
+          <li><strong>2 días a la semana</strong><span>32 €/mes</span></li>
+        </ul>
+        <p class="small">El Premini federado se inscribe a través de Baloncesto Estudiantes Pontevedra.</p>
+      </div>
+      <div class="card">
+        <h3>Actividades y horarios</h3>
+        <table class="schedule">
+          {% for g in site.data.horarios.rca %}
+          <tr><td><strong>{{ g.grupo }}</strong><br><span>{{ g.edad }}</span></td><td>{{ g.dias }}<br><span>{{ g.hora }}</span></td></tr>
+          {% endfor %}
+        </table>
+        <a class="btn btn-primary block" href="{{ wa }}" target="_blank" rel="noopener">Pregunta por un hueco</a>
+      </div>
     </div>
-    <div class="card">
-      <h3>Actividades y horarios</h3>
-      <table class="schedule">
-        {% for g in site.data.horarios.rca %}
-        <tr><td><strong>{{ g.grupo }}</strong><br><span>{{ g.edad }}</span></td><td>{{ g.dias }}<br><span>{{ g.hora }}</span></td></tr>
-        {% endfor %}
-      </table>
-      <a class="btn btn-primary block" href="{{ wa }}" target="_blank" rel="noopener">Pregunta por un hueco</a>
+    <div class="mosaic">
+      <figure class="ph tall"><img loading="lazy" decoding="async" src="{{ '/assets/img/rca-patio-escuela.jpg' | relative_url }}" alt="Entrenador explicando un ejercicio a dos niños en el patio cubierto del colegio"></figure>
+      <figure class="ph"><img loading="lazy" decoding="async" src="{{ '/assets/img/rca-premini-charla.jpg' | relative_url }}" alt="Entrenador sentado con un balón charlando con dos niños con la equipación del Estudiantes"></figure>
+      <figure class="ph"><img loading="lazy" decoding="async" src="{{ '/assets/img/rca-premini-balon.jpg' | relative_url }}" alt="Entrenador con un niño que hace girar un balón en el pabellón"></figure>
     </div>
   </div>
 </section>
 
 <!-- ───────────── LA SALA ───────────── -->
 <section class="section dark" id="sala">
-  <div class="wrap split reverse">
-    <div>
-      <p class="kicker">Entrenamiento adultos</p>
-      <h2>La Sala</h2>
-      <p>Fuerza, movilidad y trabajo funcional en grupos pequeños. Sin espejos ni postureo: entrenamiento de verdad, adaptado a cada cuerpo y a cada edad.</p>
-      <p>Da igual si vienes de cero o si llevas años entrenando. Aquí se suda, se aprende y se sale mejor de lo que se entró.</p>
+  <div class="wrap">
+    <div class="split reverse">
+      <div>
+        <p class="kicker">Entrenamiento adultos</p>
+        <h2>La Sala</h2>
+        <p>Fuerza, movilidad y trabajo funcional en grupos pequeños. Sin espejos ni postureo: entrenamiento de verdad, adaptado a cada cuerpo y a cada edad.</p>
+        <p>Da igual si vienes de cero o si llevas años entrenando. Aquí se suda, se aprende y se sale mejor de lo que se entró.</p>
+      </div>
+      <div class="card card-dark">
+        <h3>Actividades y horarios</h3>
+        <table class="schedule">
+          {% for g in site.data.horarios.sala %}
+          <tr><td><strong>{{ g.grupo }}</strong><br><span>{{ g.edad }}</span></td><td>{{ g.dias }}<br><span>{{ g.hora }}</span></td></tr>
+          {% endfor %}
+        </table>
+        <a class="btn btn-primary block" href="{{ wa }}" target="_blank" rel="noopener">Reserva tu clase de prueba</a>
+      </div>
     </div>
-    <div class="card card-dark">
-      <h3>Actividades y horarios</h3>
-      <table class="schedule">
-        {% for g in site.data.horarios.sala %}
-        <tr><td><strong>{{ g.grupo }}</strong><br><span>{{ g.edad }}</span></td><td>{{ g.dias }}<br><span>{{ g.hora }}</span></td></tr>
-        {% endfor %}
-      </table>
-      <a class="btn btn-primary block" href="{{ wa }}" target="_blank" rel="noopener">Reserva tu clase de prueba</a>
+    <div class="mosaic flip">
+      <figure class="ph tall"><img loading="lazy" decoding="async" src="{{ '/assets/img/sala-balon.jpg' | relative_url }}" alt="Entrenador haciendo girar un balón de baloncesto sobre el dedo en La Sala"></figure>
+      <figure class="ph"><img loading="lazy" decoding="async" src="{{ '/assets/img/sala-entrenamiento.jpg' | relative_url }}" alt="Entrenador ayudando a una alumna con un ejercicio de movilidad en el suelo de La Sala"></figure>
+      <figure class="ph"><img loading="lazy" decoding="async" src="{{ '/assets/img/sala-cesped-perro.jpg' | relative_url }}" alt="Dos personas sentadas en el césped y un perro tumbado panza arriba en primer plano"></figure>
     </div>
   </div>
 </section>
@@ -69,6 +88,10 @@ layout: default
     <p class="kicker">Campus de verano</p>
     <h2>Escuela de verano</h2>
     <p class="intro">Semanas de deporte, naturaleza y juego para que el verano también sea de campo.</p>
+    <div class="duo square">
+      <figure class="ph"><img loading="lazy" decoding="async" src="{{ '/assets/img/verano-baul-1.jpg' | relative_url }}" alt="Entrenador con un grupo de niños sentados alrededor de un baúl abierto" style="object-position:50% 40%"></figure>
+      <figure class="ph"><img loading="lazy" decoding="async" src="{{ '/assets/img/verano-baul-2.jpg' | relative_url }}" alt="Vista general de la actividad del baúl: niños sentados en círculo sobre las colchonetas" style="object-position:50% 45%"></figure>
+    </div>
     <div class="grid3">
       <div class="tile"><span class="tile-ico">🏀</span><h3>Baloncesto y multideporte</h3><p>Técnica, juegos y retos cada mañana, adaptados a cada edad.</p></div>
       <div class="tile"><span class="tile-ico">🌳</span><h3>Naturaleza</h3><p>Rutas, río, juegos al aire libre y mucho espacio para moverse.</p></div>
@@ -86,15 +109,19 @@ layout: default
       <h2>Huerta</h2>
       <p>Cultivamos en bancales, con compost hecho en casa y siguiendo el ritmo de cada estación. La huerta es otra forma de entrenar: paciencia, constancia y trabajo en equipo.</p>
       <p>Aquí compartimos lo que sembramos, lo que aprendemos y lo que (a veces) nos come el bicho.</p>
+      <div class="card">
+        <h3>Qué hacemos</h3>
+        <ul class="list">
+          <li>Siembra y cuidado por temporadas</li>
+          <li>Compost y abono propios</li>
+          <li>Talleres para peques y familias</li>
+          <li>Cosecha compartida</li>
+        </ul>
+      </div>
     </div>
-    <div class="card">
-      <h3>Qué hacemos</h3>
-      <ul class="list">
-        <li>Siembra y cuidado por temporadas</li>
-        <li>Compost y abono propios</li>
-        <li>Talleres para peques y familias</li>
-        <li>Cosecha compartida</li>
-      </ul>
+    <div class="duo tall stagger">
+      <figure class="ph"><img loading="lazy" decoding="async" src="{{ '/assets/img/huerta-pimientos.jpg' | relative_url }}" alt="Entrenador agachado entre pimientos y tomates cuidando la huerta"></figure>
+      <figure class="ph"><img loading="lazy" decoding="async" src="{{ '/assets/img/huerta-lena.jpg' | relative_url }}" alt="Entrenador sonriendo frente a un muro de piedra y una pila de leña"></figure>
     </div>
   </div>
 </section>
@@ -102,15 +129,33 @@ layout: default
 <!-- ───────────── FILOSOFÍA ───────────── -->
 <section class="section dark" id="filosofia">
   <div class="wrap">
-    <p class="kicker">Cómo trabajamos</p>
-    <h2>Filosofía</h2>
-    <p class="intro">Creemos que el deporte en el rural es una forma de hacer comunidad. No buscamos fichar talentos, buscamos que nadie se quede fuera y que cada uno llegue tan lejos como quiera.</p>
+    <div class="split">
+      <div>
+        <p class="kicker">Cómo trabajamos</p>
+        <h2>Filosofía</h2>
+        <p class="intro">Creemos que el deporte en el rural es una forma de hacer comunidad. No buscamos fichar talentos, buscamos que nadie se quede fuera y que cada uno llegue tan lejos como quiera.</p>
+      </div>
+      <figure class="ph wide"><img loading="lazy" decoding="async" src="{{ '/assets/img/filosofia-pizarra.jpg' | relative_url }}" alt="Entrenador escribiendo en una pizarra el plan de entrenamiento"></figure>
+    </div>
     <ol class="steps">
       <li><span>1</span><h3>Adherencia</h3><p>Que les guste venir. Lo primero es disfrutar.</p></li>
       <li><span>2</span><h3>Hábito</h3><p>Que el deporte forme parte de su semana.</p></li>
       <li><span>3</span><h3>Compromiso</h3><p>Con el grupo, con el entrenador y consigo mismos.</p></li>
       <li><span>4</span><h3>Excelencia</h3><p>Dar lo mejor de cada uno, sea cual sea su nivel.</p></li>
     </ol>
+  </div>
+</section>
+
+<!-- ───────────── RECONOCIMIENTO ───────────── -->
+<section class="section soft" id="premio">
+  <div class="wrap split">
+    <figure class="ph portrait"><img loading="lazy" decoding="async" src="{{ '/assets/img/premio-mejor-club-gallego.jpg' | relative_url }}" alt="Entrega del premio a Mejor Club Gallego en un acto, con Rural Champs en la pantalla gigante" style="object-position:50% 40%"></figure>
+    <div>
+      <p class="kicker">Reconocimiento</p>
+      <h2>Mejor Club Gallego</h2>
+      <p>Rural Champs Academy recibió el premio <strong>Mejor Club Gallego · Acción Social 25/26</strong> de la FEGABA.</p>
+      <p>Un premio que es de todas las familias y de todos los chavales que hacen posible que el deporte llegue al rural.</p>
+    </div>
   </div>
 </section>
 
@@ -122,6 +167,7 @@ layout: default
     <div class="grid3">
       {% for post in site.posts limit:3 %}
       <a class="post-card" href="{{ post.url | relative_url }}">
+        {% if post.imagen %}<img class="post-thumb" loading="lazy" decoding="async" src="{{ post.imagen | relative_url }}" alt="">{% endif %}
         <p class="post-date">{{ post.date | date: "%d/%m/%Y" }}</p>
         <h3>{{ post.title }}</h3>
         <p>{{ post.excerpt | strip_html | truncatewords: 22 }}</p>

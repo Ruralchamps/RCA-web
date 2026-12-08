@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Bienvenidos a la nueva web de Rural Champs"
+imagen: /assets/img/retrato-gorra.jpg
 ---
 
 Por fin tenemos casa en internet. Aquí vais a encontrar los horarios de todos los grupos, las novedades del club y lo que vamos haciendo en la huerta y en La Sala.

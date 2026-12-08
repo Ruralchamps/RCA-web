@@ -135,3 +135,46 @@ h3{font-size:1.3rem}
   .menu-toggle:checked ~ .nav{display:flex}
 }
 @media (max-width:520px){ .steps{grid-template-columns:1fr} }
+
+/* ───────── Fotos ───────── */
+figure{margin:0}
+.ph{position:relative;margin:0;border-radius:22px;overflow:hidden;background:#e9dcd9;box-shadow:0 14px 34px rgba(58,51,48,.16)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.dark .ph{box-shadow:0 14px 34px rgba(0,0,0,.4)}
+
+/* Portada: foto al lado del texto */
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero-photo{position:relative}
+.hero-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:30px;background:var(--coral-strong);opacity:.9}
+.hero-photo img{position:relative;display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:28px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+
+/* Mosaico: una foto alta + dos apaisadas */
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:56px}
+.mosaic .ph{aspect-ratio:3/2}
+.mosaic .tall{grid-row:span 2;aspect-ratio:auto}
+.mosaic .tall img{position:absolute;inset:0}
+.mosaic.flip .tall{grid-column:2;grid-row:1 / span 2}
+
+/* Pareja de fotos */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:34px 0}
+.duo.square .ph{aspect-ratio:1/1}
+.duo.tall{margin:0}
+.duo.tall .ph{aspect-ratio:3/4}
+.duo.stagger .ph:nth-child(2){margin-top:40px}
+
+.ph.wide{aspect-ratio:3/2}
+.ph.portrait{aspect-ratio:4/5}
+
+/* Blog: miniatura */
+.post-thumb{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;margin-bottom:16px}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-photo{margin-right:18px}
+  .hero-photo img{aspect-ratio:4/3}
+  .mosaic{grid-template-columns:1fr;margin-top:40px}
+  .mosaic .tall,.mosaic.flip .tall{grid-column:auto;grid-row:auto;aspect-ratio:4/5}
+  .duo.square{grid-template-columns:1fr 1fr}
+}
+.post-cover{width:100%;max-height:480px;object-fit:cover;object-position:50% 35%}
