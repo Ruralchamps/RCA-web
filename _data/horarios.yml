@@ -6,28 +6,28 @@
 
 rca:
   - grupo: Baby Basket
-    edad: "4 a 6 años"
-    dias: "Por confirmar"
-    hora: "--:--"
+    edad: "Nacidos en 2019 y 2020"
+    dias: "Lunes y miércoles"
+    hora: "16:00 a 17:00"
   - grupo: Escuela deportiva
-    edad: "7 a 11 años"
-    dias: "Por confirmar"
-    hora: "--:--"
+    edad: "Todas las edades"
+    dias: "Lunes y miércoles"
+    hora: "16:00 a 17:00"
   - grupo: Premini federado
-    edad: "10 y 11 años"
-    dias: "Por confirmar"
-    hora: "--:--"
+    edad: "Nacidos en 2017 y 2018"
+    dias: "Lunes y miércoles"
+    hora: "16:00 a 17:15"
   - grupo: El Club de La Canasta Grande
-    edad: "12 a 14 años"
+    edad: "Adolescentes y adultos"
     dias: "Jueves"
-    hora: "--:--"
+    hora: "16:00 a 17:30"
 
 sala:
-  - grupo: Entrenamiento de fuerza
+  - grupo: Gimnasia de fuerza
+    edad: "Mayores de 60"
+    dias: "Lunes y miércoles"
+    hora: "11:00"
+  - grupo: Entrenamiento Rural Champs
     edad: "Adultos"
-    dias: "Por confirmar"
-    hora: "--:--"
-  - grupo: Workout funcional
-    edad: "Adultos"
-    dias: "Por confirmar"
-    hora: "--:--"
+    dias: "Lunes y miércoles"
+    hora: "12:30 y 18:30"

@@ -53,5 +53,12 @@
     <p class="copy">© {{ site.time | date: '%Y' }} Rural Champs Academy</p>
   </footer>
 
+<script>
+(function(){var s=document.querySelector('.slides');if(!s)return;var im=s.querySelectorAll('.slide');if(im.length<2)return;
+var i=0,t=null,rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function go(){im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on');}
+function start(){if(!rm&&!t)t=setInterval(go,3000);}function stop(){clearInterval(t);t=null;}
+s.addEventListener('mouseenter',stop);s.addEventListener('mouseleave',start);start();})();
+</script>
 </body>
 </html>

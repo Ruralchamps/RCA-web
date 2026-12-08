@@ -34,9 +34,13 @@ p{margin:0 0 16px}
 .split{display:flex;flex-wrap:wrap;gap:56px}
 #rca{padding-bottom:112px}
 .col-main{flex:1 1 560px;min-width:0}
-.col-photos{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:16px}
-.col-photos img:first-child{width:100%;aspect-ratio:4/5;object-fit:cover}
-.col-photos img:last-child{width:68%;align-self:flex-end;aspect-ratio:1/1;object-fit:cover;object-position:35% 50%}
+.slides{flex:1 1 380px;min-width:0;position:relative;aspect-ratio:4/5;max-height:640px;overflow:hidden;background:var(--tint)}
+.slides .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
+.slides .slide.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.slides .slide{transition:none}}
+.sala-fotos{margin-top:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:48px}
+.sala-fotos img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+@media (max-width:820px){.sala-fotos{grid-template-columns:1fr}}
 .note{font-size:15px;line-height:1.6;margin-top:16px}
 
 table.horarios{width:100%;border-collapse:collapse;margin:28px 0 8px;font-size:16px}
@@ -61,8 +65,8 @@ table.horarios{width:100%;border-collapse:collapse;margin:28px 0 8px;font-size:1
 /* huerta */
 .huerta{padding-bottom:112px;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start}
 .huerta>div{flex:1 1 400px;min-width:0}
-.huerta img:nth-of-type(1){flex:0 1 320px;width:320px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
-.huerta img:nth-of-type(2){flex:0 1 260px;width:260px;aspect-ratio:1/1;object-fit:cover;margin-top:96px}
+.huerta .h-main{flex:1 1 440px;width:440px;max-width:100%;aspect-ratio:4/3;object-fit:cover}
+.huerta img:not(.h-main){flex:0 1 260px;width:260px;aspect-ratio:1/1;object-fit:cover;margin-top:96px}
 
 /* filosofía */
 .filosofia{background:var(--charcoal);color:#F4ECEA;padding:96px 0}
@@ -124,7 +128,7 @@ table.horarios{width:100%;border-collapse:collapse;margin:28px 0 8px;font-size:1
   .hero .link-ul{display:inline-block;margin:16px 0 0}
   .sala-banner{height:300px}
   .verano,.premio{padding-top:72px;padding-bottom:72px}
-  .huerta img:nth-of-type(1),.huerta img:nth-of-type(2){width:100%;flex-basis:100%;margin-top:0}
+  .huerta img{width:100%;flex-basis:100%;margin-top:0}
   .filosofia{padding:64px 0}
   .horarios td:nth-child(2){white-space:nowrap}
   .menu-btn{display:block;width:44px;height:44px;cursor:pointer;position:relative}

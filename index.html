@@ -16,7 +16,7 @@ layout: default
 <section id="rca" class="wrap split">
   <div class="col-main">
     <h2>RCA, baloncesto base</h2>
-    <p>Rural Champs Academy nació como deporte escolar en el CEIP Cordo Boullosa. Hoy somos unos 30 chavales y chavalas de 4 a 14 años, con canastas a su medida y una idea clara: que jugar al baloncesto sea lo mejor de su semana. Esta temporada federamos por primera vez un equipo Premini.</p>
+    <p>Rural Champs Academy nació como deporte escolar en el CEIP Cordo Boullosa. Hoy somos unos 30 chavales y chavalas, con canastas a su medida y una idea clara: que jugar al baloncesto sea lo mejor de su semana. Esta temporada federamos por primera vez un equipo Premini.</p>
     <table class="horarios">
       <thead><tr><th>Grupo</th><th>Edad</th><th>Días</th><th>Hora</th></tr></thead>
       <tbody>
@@ -25,21 +25,27 @@ layout: default
       {% endfor %}
       </tbody>
     </table>
-    <p class="note">Cuota: 20 €/mes un día a la semana, 32 €/mes dos días. El Premini federado se inscribe a través de Baloncesto Estudiantes Pontevedra.</p>
+    <p class="note">Lunes en el Pabellón Municipal de Pontecaldelas y miércoles en el CEIP Cordo Boullosa. El jueves de La Canasta Grande es en el Pabellón. El Premini federado se inscribe a través de Baloncesto Estudiantes Pontevedra. Cuota: 20 €/mes un día a la semana, 32 €/mes dos días.</p>
   </div>
-  <div class="col-photos">
-    <img loading="lazy" src="{{ '/assets/img/rca-patio-escuela.jpg' | relative_url }}" alt="Entrenador explicando un ejercicio a dos niños en el patio del colegio">
-    <img loading="lazy" src="{{ '/assets/img/rca-premini-charla.jpg' | relative_url }}" alt="Entrenador charlando con dos niños con la equipación del Estudiantes">
+  <div class="slides" aria-roledescription="carrusel" aria-label="Fotos de RCA">
+    {% assign fotos = "rca-jugadora.jpg|Jugadora de RCA botando el balón en un partido;rca-equipo-banquillo.jpg|Niñas y niños de RCA sonriendo en el banquillo con sus entrenadores;rca-patio-escuela.jpg|Entrenador explicando un ejercicio a dos niños en el patio del colegio;rca-pabellon.jpg|Entrenamiento en el pabellón municipal;rca-colegio-balones.jpg|Niños botando balones bajo el porche del colegio;rca-grupo-verano.jpg|Foto de grupo con balones y picas;premini-banco.jpg|Niños del Premini en el banquillo" | split: ";" %}
+    {% for f in fotos %}{% assign p = f | split: "|" %}<img class="slide{% if forloop.first %} on{% endif %}" {% unless forloop.first %}loading="lazy" {% endunless %}src="{{ '/assets/img/' | append: p[0] | relative_url }}" alt="{{ p[1] }}">
+    {% endfor %}
   </div>
 </section>
 
 <section id="sala" class="sala">
-  <img class="sala-banner" loading="lazy" src="{{ '/assets/img/sala-entrenamiento.jpg' | relative_url }}" alt="Entrenador ayudando a una alumna con un ejercicio de movilidad">
+  <div class="sala-fotos">
+    <img loading="lazy" src="{{ '/assets/img/sala-goma.jpg' | relative_url }}" alt="Entrenamiento con goma elástica">
+    <img loading="lazy" src="{{ '/assets/img/sala-golpeo.jpg' | relative_url }}" alt="Entrenamiento de boxeo con guantes">
+    <img loading="lazy" src="{{ '/assets/img/sala-estiramiento.jpg' | relative_url }}" alt="Alumna estirando en la colchoneta con su entrenador">
+  </div>
   <div class="wrap split">
     <div>
       <h2>La Sala</h2>
-      <p>Fuerza, movilidad y trabajo funcional en grupos pequeños. Sin espejos ni postureo: entrenamiento de verdad, adaptado a cada cuerpo y a cada edad.</p>
-      <p>Da igual si vienes de cero o si llevas años entrenando.</p>
+      <p>Nuestra sala está en una aldea de Pontecaldelas, en el antiguo bar del pueblo. Grupos de 7 personas como máximo, sin espejos ni postureo: entrenamiento de verdad, adaptado a cada cuerpo.</p>
+      <p><strong>Entrenamiento Rural Champs:</strong> fuerza, trabajo funcional, boxeo y movilidad, con gomas, kettlebells y balones. Da igual si vienes de cero o si llevas años entrenando.</p>
+      <p><strong>Gimnasia de fuerza +60:</strong> una clase suave para ganar fuerza, equilibrio y autonomía.</p>
     </div>
     <div class="sala-box">
       <table class="horarios" style="margin-top:0">
@@ -50,6 +56,7 @@ layout: default
         {% endfor %}
         </tbody>
       </table>
+      <p class="note">Clase suelta 9 €. Bono de 4 clases 30 €. Bono de 8 clases 50 €.</p>
       <a class="btn" href="{{ wa }}" target="_blank" rel="noopener">Reserva tu clase de prueba</a>
     </div>
   </div>
@@ -59,9 +66,9 @@ layout: default
   <img loading="lazy" src="{{ '/assets/img/verano-baul-1.jpg' | relative_url }}" alt="Niños sentados alrededor de un baúl abierto con su entrenador">
   <div>
     <h2>Escuela de verano</h2>
-    <p>Semanas de deporte, naturaleza y juego para que el verano también sea de campo.</p>
+    <p>Una semana de deporte, naturaleza y juego para niños de 6 a 11 años, de 9:30 a 13:30, en grupos de 12 a 15. Se hace en Anceu: parque, sala y huerta. La última edición fue del 1 al 5 de septiembre de 2025.</p>
     <p><strong>Baloncesto y multideporte:</strong> técnica, juegos y retos cada mañana.<br><strong>Naturaleza:</strong> rutas, río y juegos al aire libre.<br><strong>Huerta:</strong> plantar, regar y recoger.</p>
-    <a class="btn" href="{{ wa }}" target="_blank" rel="noopener">Avísame cuando abran las plazas</a>
+    <a class="btn" href="{{ wa }}" target="_blank" rel="noopener">Avísame de la próxima edición</a>
   </div>
 </section>
 
@@ -71,7 +78,7 @@ layout: default
     <p>Cultivamos en bancales, con compost hecho en casa y siguiendo el ritmo de cada estación. La huerta es otra forma de entrenar: paciencia, constancia y trabajo en equipo.</p>
     <p>Aquí compartimos lo que sembramos, lo que aprendemos y lo que, a veces, nos come el bicho.</p>
   </div>
-  <img loading="lazy" src="{{ '/assets/img/huerta-lena.jpg' | relative_url }}" alt="Entrenador sonriendo ante un muro de piedra y una pila de leña">
+  <img class="h-main" loading="lazy" src="{{ '/assets/img/huerta-ninos.jpg' | relative_url }}" alt="Niñas plantando en la huerta junto a su monitor">
   <img loading="lazy" src="{{ '/assets/img/huerta-pimientos.jpg' | relative_url }}" alt="Entrenador agachado entre pimientos">
 </section>
 
