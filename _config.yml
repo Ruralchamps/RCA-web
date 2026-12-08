@@ -11,3 +11,7 @@ timezone: Europe/Madrid
 exclude:
   - README.md
   - preview.py
+
+# Dirección temporal de GitHub Pages. Cuando conectemos ruralchamps.com, dejar baseurl: "" y url: "https://ruralchamps.com"
+url: "https://ruralchamps.github.io"
+baseurl: "/RCA-web"
