@@ -3,7 +3,7 @@ layout: default
 ---
 {% capture wa %}https://wa.me/{{ site.whatsapp }}?text={{ site.whatsapp_texto | uri_escape }}{% endcapture %}
 
-<section class="wrap hero">
+<section class="wrap hero band dk">
   <div class="hero-text">
     <h1>Un club rural para todas las edades</h1>
     <p>Escuela deportiva en Pontecaldelas: baloncesto y multideporte para peques y chavales, entrenamiento y fuerza para adultos y mayores. Cerca de casa, en pequeño y sin prisa.</p>
@@ -13,7 +13,7 @@ layout: default
   <img src="{{ '/assets/img/rca-equipo-banquillo.jpg' | relative_url }}" alt="Niñas y niños de RCA sonriendo en el banquillo con sus entrenadores">
 </section>
 
-<section id="rca" class="wrap split">
+<section id="rca" class="wrap split band dk2">
   <div class="col-main">
     <h2>RCA, escuela deportiva y baloncesto base</h2>
     <p>Rural Champs Academy nació como deporte escolar en el CEIP Cordo Boullosa. Hoy somos unos 30 chavales y chavalas, con canastas a su medida y una idea clara: que jugar al baloncesto sea lo mejor de su semana. Esta temporada federamos por primera vez un equipo Premini.</p>
@@ -34,7 +34,7 @@ layout: default
   </div>
 </section>
 
-<section id="sala" class="sala">
+<section id="sala" class="sala band-coral">
   <div class="sala-fotos">
     <img loading="lazy" src="{{ '/assets/img/sala-goma.jpg' | relative_url }}" alt="Entrenamiento con goma elástica">
     <img loading="lazy" src="{{ '/assets/img/sala-golpeo.jpg' | relative_url }}" alt="Entrenamiento de boxeo con guantes">
@@ -67,7 +67,7 @@ layout: default
   </div>
 </section>
 
-<section id="verano" class="wrap verano">
+<section id="verano" class="wrap verano band dk">
   <div class="v-fotos">
     <img loading="lazy" src="{{ '/assets/img/verano-baul-1.jpg' | relative_url }}" alt="Niños sentados alrededor de un baúl abierto con su monitor">
     <img loading="lazy" src="{{ '/assets/img/verano-sala.jpg' | relative_url }}" alt="Niños haciendo acrobacias y dibujando en la sala durante la escuela de verano">
@@ -80,7 +80,7 @@ layout: default
   </div>
 </section>
 
-<section id="huerta" class="wrap huerta">
+<section id="huerta" class="wrap huerta band dk2">
   <div>
     <h2>La huerta</h2>
     <p>Cultivamos en bancales, con compost hecho en casa y siguiendo el ritmo de cada estación. La huerta es otra forma de entrenar: paciencia, constancia y trabajo en equipo.</p>
@@ -93,7 +93,7 @@ layout: default
   </div>
 </section>
 
-<section id="filosofia" class="filosofia">
+<section id="filosofia" class="filosofia band-rojo">
   <div class="wrap">
     <div class="col">
       <h2>Filosofía</h2>
@@ -109,7 +109,7 @@ layout: default
   </div>
 </section>
 
-<section class="wrap premio">
+<section class="wrap premio band dk">
   <img loading="lazy" src="{{ '/assets/img/premio-mejor-club-gallego.jpg' | relative_url }}" alt="Entrega del premio Mejor Club Gallego con Rural Champs en la pantalla">
   <div>
     <h2>Mejor Club Gallego</h2>
@@ -126,7 +126,7 @@ layout: default
 </section>
 {% endif %}
 
-<section id="blog" class="wrap blog-home">
+<section id="blog" class="wrap blog-home band dk2">
   <h2>Blog</h2>
   {% for post in site.posts limit:3 %}
   <a class="post-row" href="{{ post.url | relative_url }}">

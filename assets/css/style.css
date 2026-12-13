@@ -1,5 +1,5 @@
 /* Rural Champs · diseño A "Cercana" */
-:root{--paper:#F3DCD7;--ink:#2A2220;--coral:#D8857F;--coral-dark:#A8554B;--tint:#F6E6E3;--charcoal:#1E1A19;--soft:#8A5B55;--line:#DDCFCB}
+:root{--paper:#1E1A19;--ink:#2A2220;--coral:#D8857F;--coral-dark:#A8554B;--tint:#F6E6E3;--charcoal:#1E1A19;--soft:#8A5B55;--line:#DDCFCB}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:Poppins,system-ui,sans-serif;font-size:17px;line-height:1.7}
@@ -147,3 +147,20 @@ table.horarios{width:100%;border-collapse:collapse;margin:28px 0 8px;font-size:1
 
 .verano .v-fotos{flex:1 1 380px;min-width:0;display:grid;gap:8px}
 .verano .v-fotos img{width:100%;display:block;object-fit:cover}
+
+/* fondos oscuros de la paleta */
+.band{position:relative;clip-path:inset(0 -100vmax)}
+.band.dk{background:#1E1A19;box-shadow:0 0 0 100vmax #1E1A19}
+.band.dk2{background:#2A2220;box-shadow:0 0 0 100vmax #2A2220}
+.band.dk,.band.dk2{--ink:#FAF9F6;--soft:#E3B3AC;--line:#4A3F3C;color:#FAF9F6}
+.band.dk .btn,.band.dk2 .btn{background:var(--coral);color:#1E1A19}
+.band.dk h1,.band.dk h2,.band.dk2 h2{color:#FAF9F6}
+.sala.band-coral{background:#D8857F;--ink:#1E1A19;--soft:#5B2E29;--line:#B96C65;color:#1E1A19}
+.sala.band-coral .btn{background:#1E1A19;color:#FAF9F6}
+.filosofia.band-rojo{background:#A8554B}
+.footer{background:#A8554B}
+.topbar{background:#1E1A19;color:#FAF9F6}
+.topbar a{color:#FAF9F6}
+.topbar .nav-cta{background:var(--coral);color:#1E1A19}
+.filosofia.band-rojo dt{color:#FAF9F6}
+.filosofia.band-rojo,.filosofia.band-rojo .lead{color:#FAF9F6}
